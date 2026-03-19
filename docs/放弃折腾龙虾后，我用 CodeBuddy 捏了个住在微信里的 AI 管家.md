@@ -1,4 +1,4 @@
-GitHub 开源地址：[auxito/karvisforyou](https://github.com/auxito/karvisforyou) | 项目主页：[ChronoMind](https://github.com/auxito/karvisforyou)
+GitHub 开源地址：[auxito/chronomind](https://github.com/auxito/chronomind) | 项目主页：[ChronoMind](https://github.com/auxito/chronomind)
 
 ![](images/Pasted%20image%2020260310141909.png)
 
@@ -79,7 +79,7 @@ GitHub 开源地址：[auxito/karvisforyou](https://github.com/auxito/karvisfory
 
 再说代码。ChronoMind 的所有代码都是用 **CodeBuddy** 写的。准确说，是我描述需求，CodeBuddy 写代码。我调试、测试、提反馈，它改。就这样，春节在家两周来回迭代了 12 个版本。
 
-举个例子——你现在看到的这个产品官网 [ChronoMind](https://github.com/auxito/karvisforyou)。
+举个例子——你现在看到的这个产品官网 [ChronoMind](https://github.com/auxito/chronomind)。
 
 是我用 CodeBuddy **5 分钟搭起来的**：
 
@@ -218,11 +218,11 @@ GitHub 开源地址：[auxito/karvisforyou](https://github.com/auxito/karvisfory
 
 ChronoMind 已经开源。如果你也想拥有一个住在微信里的 AI 伙伴，欢迎来 GitHub 看看，Fork 回去改成你自己的版本。
 
-🔗 **GitHub：** [github.com/auxito/karvisforyou](https://github.com/auxito/karvisforyou)
+🔗 **GitHub：** [github.com/auxito/chronomind](https://github.com/auxito/chronomind)
 
-**简单用法：**直接对codebuddy说，帮我在本地部署一下这个项目：https://github.com/auxito/karvisforyou  。
+**简单用法：**直接对codebuddy说，帮我在本地部署一下这个项目：https://github.com/auxito/chronomind  。
 
 
 如果有问题的话，相信他会帮你搞定。
 
-🌐 **官网：** [ChronoMind](https://github.com/auxito/karvisforyou)
+🌐 **官网：** [ChronoMind](https://github.com/auxito/chronomind)

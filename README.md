@@ -127,8 +127,8 @@ brain.process()
 ### 部署方式一：一键脚本
 
 ```bash
-git clone https://github.com/auxito/karvisforyou.git
-cd karvisforyou
+git clone https://github.com/auxito/chronomind.git ChronoMind
+cd ChronoMind
 chmod +x setup.sh
 ./setup.sh
 ```
@@ -136,8 +136,8 @@ chmod +x setup.sh
 ### 部署方式二：Docker
 
 ```bash
-git clone https://github.com/auxito/karvisforyou.git
-cd karvisforyou
+git clone https://github.com/auxito/chronomind.git ChronoMind
+cd ChronoMind
 cp .env.example src/.env
 nano src/.env          # 填入配置
 cd deploy
@@ -147,7 +147,7 @@ docker-compose up -d
 ### 部署方式三：手动
 
 ```bash
-cd karvisforyou/src
+cd ChronoMind/src
 pip3 install -r requirements.txt
 cp ../.env.example .env
 nano .env              # 填入配置
@@ -198,7 +198,7 @@ python3 app.py
 ## 项目结构
 
 ```
-karvisforyou/
+ChronoMind/
 ├── setup.sh                 # 一键安装脚本
 ├── .env.example             # 配置模板
 ├── src/                     # 核心代码
@@ -262,7 +262,7 @@ data/
 
 ## 项目地址
 
-🔗 **https://github.com/auxito/karvisforyou**
+🔗 **GitHub：** https://github.com/auxito/chronomind
 
 ---
 

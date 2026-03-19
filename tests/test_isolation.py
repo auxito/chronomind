@@ -11,9 +11,9 @@ ChronoMind 数据隔离测试
 7. 并发安全
 
 运行方式:
-    cd karvisforyou/src && python -m pytest ../tests/test_isolation.py -v
+    cd ChronoMind/src && python -m pytest ../tests/test_isolation.py -v
     或:
-    cd karvisforyou && python tests/test_isolation.py
+    cd ChronoMind && python tests/test_isolation.py
 """
 import os
 import sys

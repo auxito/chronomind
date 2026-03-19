@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-KarvisForAll V12 用户上下文管理
+ChronoMind V12 用户上下文管理
 每个用户请求携带 UserContext，封装该用户的所有路径、IO 后端和配置。
 
 V12 改造要点：
@@ -331,7 +331,7 @@ def _init_default_files(ctx: UserContext):
         channel = "telegram" if ctx.user_id.startswith("tg_") else "wework"
         config_data = {
             "nickname": "",
-            "ai_name": "Karvis",
+            "ai_name": "ChronoMind",
             "soul_override": "",
             "channel": channel,
             "role": "user",

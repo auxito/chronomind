@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-KarvisForAll 统一配置
+ChronoMind 统一配置
 凭证和运行参数集中管理。
 路径相关已迁移到 user_context.py（按用户隔离）。
 """
@@ -68,7 +68,12 @@ SCHEDULER_PUSH_MAX_DAILY = 6      # 每日所有主动推送总上限
 SCHEDULER_MIN_PUSH_GAP = 30       # 两次推送最小间隔（分钟）
 
 # ============ 日志查看 ============
-LOG_FILE_KARVISFORALL = os.environ.get("LOG_FILE_KARVISFORALL", "/root/KarvisForAll/logs/app.log")
+# 新变量名优先，旧变量名保留兼容，避免历史部署直接失效。
+LOG_FILE_CHRONOMIND = os.environ.get(
+    "LOG_FILE_CHRONOMIND",
+    os.environ.get("LOG_FILE_KARVISFORALL", "/root/chronomind/logs/app.log"),
+)
+LOG_FILE_KARVISFORALL = LOG_FILE_CHRONOMIND
 
 # ============ 服务端口 ============
 SERVER_PORT = int(os.environ.get("SERVER_PORT", "9000"))

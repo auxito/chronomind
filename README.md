@@ -1,9 +1,15 @@
-# KarvisForYou — 多用户 AI 生活助手
+# ChronoMind — 基于大模型路由的主动式个人 Copilot
 
-> 基于企业微信应用的 AI 生活助手，支持微信聊天置顶，支持多人共享一套部署，每人拥有独立的数据空间。
-> 记速记、管待办、写日记、追情绪、养习惯、记账理财——通过对话完成一切。
->
-> 内置 **管理员后台**（用户管理、LLM 用量监控）和 **用户 Web 端**（查看笔记、待办、日记、情绪等 14 个页面）。
+> 面向企业微信多用户场景设计并实现的主动式个人 Copilot，集多模型路由、Agent 调度、长期记忆管理与主动任务触达于一体。
+> 支持用户笔记、待办、日记、情绪等长期数据沉淀与个性化分析，并提供管理员后台与用户 Web 端。
+
+## 项目亮点
+
+- **Agent 架构设计**：构建“消息入口 → 模型决策 → Skill 调用 → 结果回写”主链路，支持复杂请求下的任务分流、工具执行与多轮迭代处理。
+- **复杂请求分流**：结合多模型路由与 Agent Loop 机制，将请求划分为直接回答、检索增强回答与工具执行三类路径，提升复杂场景下的响应质量与鲁棒性。
+- **个性化上下文建模**：基于用户 State / Memory 数据构建持续更新的个体化上下文，支持历史事件回溯、主题深潜分析和连续多轮追问。
+- **主动服务与效果优化**：结合定时调度与用户状态管理，实现提醒、复盘、签到等主动任务触发，并持续迭代检索触发策略、上下文组织方式与生成效果。
+- **评测闭环搭建**：面向长期记忆问答与阶段性复盘场景构造测试样例，建立无检索 / RAG 增强的对比评测方式，从回答相关性、完整性、历史证据覆盖率等角度分析优化效果。
 
 ---
 
@@ -121,8 +127,8 @@ brain.process()
 ### 部署方式一：一键脚本
 
 ```bash
-git clone https://github.com/sameencai/KarvisForYou.git
-cd KarvisForYou
+git clone https://github.com/auxito/karvisforyou.git
+cd karvisforyou
 chmod +x setup.sh
 ./setup.sh
 ```
@@ -130,8 +136,8 @@ chmod +x setup.sh
 ### 部署方式二：Docker
 
 ```bash
-git clone https://github.com/sameencai/KarvisForYou.git
-cd KarvisForYou
+git clone https://github.com/auxito/karvisforyou.git
+cd karvisforyou
 cp .env.example src/.env
 nano src/.env          # 填入配置
 cd deploy
@@ -141,7 +147,7 @@ docker-compose up -d
 ### 部署方式三：手动
 
 ```bash
-cd KarvisForYou/src
+cd karvisforyou/src
 pip3 install -r requirements.txt
 cp ../.env.example .env
 nano .env              # 填入配置
@@ -192,7 +198,7 @@ python3 app.py
 ## 项目结构
 
 ```
-KarvisForYou/
+karvisforyou/
 ├── setup.sh                 # 一键安装脚本
 ├── .env.example             # 配置模板
 ├── src/                     # 核心代码
@@ -254,9 +260,9 @@ data/
 
 ---
 
-## 官网
+## 项目地址
 
-🔗 **https://karvis.top**
+🔗 **https://github.com/auxito/karvisforyou**
 
 ---
 
